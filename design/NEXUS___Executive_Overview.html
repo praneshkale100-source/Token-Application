@@ -1,0 +1,989 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS — Executive Overview &amp; AI Support Intelligence</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0b11841c9ad63e7c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C3C0FF',
+        'on-primary': '#1D00A5',
+        'primary-container': '#4F46E5',
+        'on-primary-container': '#DAD7FF',
+        'secondary': '#4CD7F6',
+        'on-secondary': '#003640',
+        'secondary-container': '#03B5D3',
+        'on-secondary-container': '#00424E',
+        'tertiary': '#D0BCFF',
+        'on-tertiary': '#3C0091',
+        'tertiary-container': '#6F3DD9',
+        'on-tertiary-container': '#E3D5FF',
+        'error': '#FFB3AD',
+        'on-error': '#68000A',
+        'error-container': '#930013',
+        'on-error-container': '#FFDAD7',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#0D1322',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#464555',
+        'on-surface-variant': '#C7C4D8',
+        'outline': '#918FA1',
+        'outline-variant': '#464555',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#2A3040',
+        'inverse-primary': '#4D44E3',
+        'success': '#4EDEA3',
+        'on-success': '#003824',
+        'success-container': '#005236',
+        'on-success-container': '#6FFBBE',
+        'warning': '#FFB95F',
+        'on-warning': '#472A00',
+        'warning-container': '#653E00',
+        'on-warning-container': '#FFDDB8',
+        'cyan': '#4CD7F6',
+        'on-cyan': '#003640',
+        'cyan-container': '#004E5C',
+        'on-cyan-container': '#ACEDFF',
+        'orange': '#FFB690',
+        'on-orange': '#552100',
+        'orange-container': '#783200',
+        'on-orange-container': '#FFDBCA',
+        'violet': '#D0BCFF',
+        'on-violet': '#3C0091',
+        'violet-container': '#5516BE',
+        'on-violet-container': '#E9DDFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Ubuntu:wght@400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-surface">
+
+    <!-- Enterprise SaaS Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 bg-surface-container-low border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between min-h-screen">
+      <div class="p-gutter-md flex flex-col gap-gutter-lg">
+        <!-- Brand Header -->
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-sm pt-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-primary-container flex items-center justify-center text-on-primary-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hub</span>
+            </div>
+            <div>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-tight">NEXUS</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-cyan">AI Support Intel</p>
+            </div>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-violet border border-outline-variant">v4.2</span>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary modules" class="flex flex-col gap-gutter-md">
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-outline uppercase px-gutter-sm mb-gutter-xs">Intelligence Core</p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li>
+                <a href="#executive-overview" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+                    <span data-design-text-token="label-lg">Executive Overview</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#support-tickets" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">confirmation_number</span>
+                    <span data-design-text-token="label-lg">Support Tickets</span>
+                  </span>
+                  <!-- COMPONENT: badge-numeric -->
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest text-cyan font-mono text-mono-sm tabular-nums">
+                    <span data-design-text-token="mono-sm">128</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#ai-analysis" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">psychology</span>
+                    <span data-design-text-token="label-lg">AI Analysis &amp; Prediction</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#nlp-processing" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">token</span>
+                    <span data-design-text-token="label-lg">NLP Processing</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#ai-explainability" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">troubleshoot</span>
+                    <span data-design-text-token="label-lg">AI Explainability</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="#insights" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">insights</span>
+                    <span data-design-text-token="label-lg">Insights</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-outline uppercase px-gutter-sm mb-gutter-xs">Operations &amp; Governance</p>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li>
+                <a href="#customers" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+                  <span data-design-text-token="label-lg">Customers</span>
+                </a>
+              </li>
+              <li>
+                <a href="#team-performance" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">leaderboard</span>
+                  <span data-design-text-token="label-lg">Team Performance</span>
+                </a>
+              </li>
+              <li>
+                <a href="#reports-export" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">summarize</span>
+                  <span data-design-text-token="label-lg">Reports &amp; Export</span>
+                </a>
+              </li>
+              <li>
+                <a href="#model-center" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">memory</span>
+                    <span data-design-text-token="label-lg">Model Center</span>
+                  </span>
+                  <!-- COMPONENT: badge-dot -->
+                  <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Model online" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+                </a>
+              </li>
+              <li>
+                <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+                  <span data-design-text-token="label-lg">Settings</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Model Telemetry Card -->
+      <div class="p-gutter-md border-t border-outline-variant">
+        <div class="bg-surface-container rounded-md p-gutter-md border border-outline-variant flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">NEXUS-NLP Engine</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">96.4% F1</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Transformer v4.2 • 18ms avg</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Command Header -->
+      <header class="sticky top-0 z-20 bg-surface-container-low border-b border-outline-variant px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Executive Overview</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Real-time NLP ticket classification, sentiment telemetry, and SLA priority routing</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs bg-surface-container border border-outline-variant rounded px-gutter-sm py-gutter-xs">
+            <span class="inline-block w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Pipeline Live • 18ms</span>
+          </div>
+
+          <select aria-label="Reporting timeframe" class="bg-surface-container border border-outline-variant rounded px-gutter-md py-gutter-sm font-label text-label-lg text-on-surface focus:border-cyan focus:ring-0">
+            <option>Last 30 Days</option>
+            <option>Last 7 Days</option>
+            <option>Last 24 Hours</option>
+          </select>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-highest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Export Report</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;ticket-input&#39;).focus();" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-tertiary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg">Run AI Prediction</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Dashboard Content -->
+      <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+        <!-- Section 1: Executive Overview KPIs -->
+        <section id="executive-overview" aria-label="Executive KPIs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+          <!-- KPI 1: Total Tickets -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface-variant">Total Tickets</h2>
+              <span class="material-symbols-outlined text-cyan text-title-md" aria-hidden="true">confirmation_number</span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">14,892</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-success mt-gutter-xs tabular-nums">+12.4% vs last 30d</p>
+            </div>
+          </article>
+
+          <!-- KPI 2: Open Tickets -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface-variant">Open Tickets</h2>
+              <span class="material-symbols-outlined text-violet text-title-md" aria-hidden="true">pending_actions</span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">1,284</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-cyan mt-gutter-xs tabular-nums">-4.2% active backlog</p>
+            </div>
+          </article>
+
+          <!-- KPI 3: Resolved Tickets -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface-variant">Resolved Tickets</h2>
+              <span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">task_alt</span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">13,608</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-success mt-gutter-xs tabular-nums">91.4% resolution rate</p>
+            </div>
+          </article>
+
+          <!-- KPI 4: High-Priority Tickets -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface-variant">High-Priority</h2>
+              <span class="material-symbols-outlined text-orange text-title-md" aria-hidden="true">priority_high</span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">147</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-orange mt-gutter-xs tabular-nums">18 approaching SLA</p>
+            </div>
+          </article>
+
+          <!-- KPI 5: Avg Resolution Time -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface-variant">Avg Resolution</h2>
+              <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">schedule</span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">2h 18m</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-success mt-gutter-xs tabular-nums">-24m faster with AI</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Section 2: Ticket Analytics (Line Chart + Donut Charts) -->
+        <section id="insights" aria-label="Ticket Analytics" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Left 7 cols: Ticket Volume & AI Resolution Line Chart -->
+          <article class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Ticket Volume &amp; AI Resolution Trend</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Daily incoming volume vs automated NLP triage and resolution</p>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="flex items-center gap-gutter-xs font-label text-label-sm text-on-surface-variant">
+                  <span class="w-2.5 h-2.5 rounded-full bg-cyan" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Incoming</span>
+                </span>
+                <span class="flex items-center gap-gutter-xs font-label text-label-sm text-on-surface-variant">
+                  <span class="w-2.5 h-2.5 rounded-full bg-violet" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">AI Triaged</span>
+                </span>
+                <span class="flex items-center gap-gutter-xs font-label text-label-sm text-on-surface-variant">
+                  <span class="w-2.5 h-2.5 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Resolved</span>
+                </span>
+              </div>
+            </header>
+
+            <!-- Inline SVG Multi-Series Line Chart -->
+            <div class="w-full overflow-x-auto">
+              <svg viewBox="0 0 640 220" class="w-full h-56" role="img" aria-label="Ticket volume and resolution line chart">
+                <!-- Horizontal Gridlines -->
+                <line x1="40" y1="20" x2="620" y2="20" stroke="#464555" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"></line>
+                <line x1="40" y1="65" x2="620" y2="65" stroke="#464555" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"></line>
+                <line x1="40" y1="110" x2="620" y2="110" stroke="#464555" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"></line>
+                <line x1="40" y1="155" x2="620" y2="155" stroke="#464555" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"></line>
+                <line x1="40" y1="190" x2="620" y2="190" stroke="#464555" stroke-width="1" opacity="0.8"></line>
+
+                <!-- Y-Axis Labels -->
+                <text x="8" y="24" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">800</text>
+                <text x="8" y="69" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">600</text>
+                <text x="8" y="114" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">400</text>
+                <text x="8" y="159" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">200</text>
+                <text x="20" y="194" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">0</text>
+
+                <!-- Incoming Tickets Line (Cyan) -->
+                <polyline fill="none" stroke="#4CD7F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="50,128 130,104 210,115 290,78 370,92 450,56 530,68 610,42"></polyline>
+                <!-- AI Triaged Line (Violet) -->
+                <polyline fill="none" stroke="#D0BCFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="50,136 130,112 210,122 290,88 370,100 450,66 530,76 610,50"></polyline>
+                <!-- Resolved Line (Success Green) -->
+                <polyline fill="none" stroke="#4EDEA3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="50,148 130,130 210,135 290,104 370,112 450,80 530,86 610,62"></polyline>
+
+                <!-- Data Points -->
+                <circle cx="290" cy="78" r="4" fill="#4CD7F6"></circle>
+                <circle cx="450" cy="56" r="4" fill="#4CD7F6"></circle>
+                <circle cx="610" cy="42" r="4" fill="#4CD7F6"></circle>
+                <circle cx="610" cy="50" r="4" fill="#D0BCFF"></circle>
+                <circle cx="610" cy="62" r="4" fill="#4EDEA3"></circle>
+
+                <!-- X-Axis Labels -->
+                <text x="42" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Mon</text>
+                <text x="122" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Tue</text>
+                <text x="202" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Wed</text>
+                <text x="282" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Thu</text>
+                <text x="362" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Fri</text>
+                <text x="442" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Sat</text>
+                <text x="522" y="210" fill="#918FA1" font-family="Space Mono, monospace" font-size="10">Sun</text>
+                <text x="598" y="210" fill="#4CD7F6" font-family="Space Mono, monospace" font-size="10">Today</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Right 5 cols: Category Distribution & Ticket Status Breakdown (Donut Charts) -->
+          <article class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Category &amp; Status Breakdown</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Predicted topic clusters and live resolution states</p>
+            </header>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-center">
+              <!-- Donut 1: Category Distribution -->
+              <div class="flex flex-col items-center gap-gutter-sm bg-surface-container-low rounded-md p-gutter-md border border-outline-variant">
+                <div class="relative w-32 h-32 flex items-center justify-center">
+                  <svg viewBox="0 0 120 120" class="w-32 h-32 -rotate-90" role="img" aria-label="Category distribution donut chart">
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#242A3A" stroke-width="14"></circle>
+                    <!-- Billing 34% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#4CD7F6" stroke-width="14" stroke-dasharray="98.2 289" stroke-dashoffset="0"></circle>
+                    <!-- Technical API 28% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#D0BCFF" stroke-width="14" stroke-dasharray="80.9 289" stroke-dashoffset="-98.2"></circle>
+                    <!-- Auth & SSO 21% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#4F46E5" stroke-width="14" stroke-dasharray="60.7 289" stroke-dashoffset="-179.1"></circle>
+                    <!-- Account 17% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#FFB690" stroke-width="14" stroke-dasharray="49.1 289" stroke-dashoffset="-239.8"></circle>
+                  </svg>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                    <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tabular-nums">14.8k</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Topics</span>
+                  </div>
+                </div>
+                <ul class="w-full flex flex-col gap-gutter-xs text-body-sm">
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-cyan"></span>Billing</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">34%</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-violet"></span>Tech API</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">28%</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-primary-container"></span>Auth/SSO</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">21%</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-orange"></span>Account</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">17%</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Donut 2: Status Breakdown -->
+              <div class="flex flex-col items-center gap-gutter-sm bg-surface-container-low rounded-md p-gutter-md border border-outline-variant">
+                <div class="relative w-32 h-32 flex items-center justify-center">
+                  <svg viewBox="0 0 120 120" class="w-32 h-32 -rotate-90" role="img" aria-label="Ticket status breakdown donut chart">
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#242A3A" stroke-width="14"></circle>
+                    <!-- Resolved 74% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#4EDEA3" stroke-width="14" stroke-dasharray="213.8 289" stroke-dashoffset="0"></circle>
+                    <!-- In Progress 17% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#4CD7F6" stroke-width="14" stroke-dasharray="49.1 289" stroke-dashoffset="-213.8"></circle>
+                    <!-- Escalated 9% -->
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#FFB690" stroke-width="14" stroke-dasharray="26.0 289" stroke-dashoffset="-262.9"></circle>
+                  </svg>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                    <span data-design-text-token="title-md" class="font-headline text-title-md text-success tabular-nums">91.4%</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">SLA Met</span>
+                  </div>
+                </div>
+                <ul class="w-full flex flex-col gap-gutter-xs text-body-sm">
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-success"></span>Resolved</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">74%</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-cyan"></span>In Progress</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">17%</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-orange"></span>Escalated</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">9%</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="flex items-center gap-gutter-xs text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-outline"></span>Reopened</span>
+                    <span class="font-mono text-mono-sm text-on-surface tabular-nums">1.2%</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Section 3: AI Analysis & Prediction + NLP Processing + AI Explainability + Structured JSON -->
+        <section id="ai-analysis" aria-label="AI Analysis and NLP Intelligence" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Left 5 cols: Live Ticket Input & NLP Preprocessing Visualization -->
+          <article id="nlp-processing" class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">AI Analysis &amp; NLP Pipeline</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Test live ticket text through cleaning, tokenization, and lemmatization</p>
+              </div>
+            </header>
+
+            <!-- Preset Sample Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mr-gutter-xs">Presets:</span>
+              <button type="button" onclick="loadSample(&#39;sso&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-label text-label-sm text-cyan hover:border-cyan transition-colors duration-state-change">SSO Outage</button>
+              <button type="button" onclick="loadSample(&#39;billing&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-label text-label-sm text-orange hover:border-orange transition-colors duration-state-change">Billing Dispute</button>
+              <button type="button" onclick="loadSample(&#39;praise&#39;)" class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-label text-label-sm text-success hover:border-success transition-colors duration-state-change">API Feedback</button>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <label for="ticket-input" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Customer Support Message</label>
+              <textarea id="ticket-input" rows="4" class="w-full rounded bg-surface-container-lowest border border-outline-variant p-gutter-md font-body text-body-md text-on-surface focus:border-cyan focus:ring-0">Our enterprise SSO integration has been throwing 401 token expired errors for 45 minutes across all EU users. This is blocking our production launch!</textarea>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline">Model: NEXUS-RoBERTa-Support-v4</span>
+                <button type="button" onclick="runPrediction()" class="shrink-0 whitespace-nowrap inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-tertiary-container transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-lg">Analyze Ticket</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- NLP Preprocessing Visualization -->
+            <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">NLP Preprocessing Stages</h3>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-cyan">4 Stages Complete</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">1. Text Cleaning &amp; Normalization</span>
+                  <p id="nlp-cleaned" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-surface-container-lowest p-gutter-sm rounded border border-outline-variant">our enterprise sso integration has been throwing 401 token expired errors for 45 minutes across all eu users this is blocking our production launch</p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <div class="bg-surface-container-lowest p-gutter-sm rounded border border-outline-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">2. Tokenization</span>
+                    <p id="nlp-tokens-count" data-design-text-token="mono-md" class="font-mono text-mono-md text-cyan tabular-nums mt-gutter-xs">24 tokens</p>
+                  </div>
+                  <div class="bg-surface-container-lowest p-gutter-sm rounded border border-outline-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">3. Stopwords Removed</span>
+                    <p id="nlp-stopwords-count" data-design-text-token="mono-md" class="font-mono text-mono-md text-violet tabular-nums mt-gutter-xs">11 filtered</p>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">4. Lemmatized Key Tokens</span>
+                  <div id="nlp-lemmas" class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-cyan-container text-on-cyan-container font-mono text-mono-sm">enterprise</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-violet-container text-on-violet-container font-mono text-mono-sm">sso</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-cyan-container text-on-cyan-container font-mono text-mono-sm">401</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-violet-container text-on-violet-container font-mono text-mono-sm">token</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-orange-container text-on-orange-container font-mono text-mono-sm">expire</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-orange-container text-on-orange-container font-mono text-mono-sm">error</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-orange-container text-on-orange-container font-mono text-mono-sm">block</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-cyan-container text-on-cyan-container font-mono text-mono-sm">production</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right 7 cols: AI Prediction Cards + AI Explainability + Structured JSON Output -->
+          <article id="ai-explainability" class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">AI Prediction &amp; Explainability</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Multi-head classification output with SHAP keyword attribution and JSON schema</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="shrink-0 whitespace-nowrap font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container tabular-nums">Inference: 18ms</span>
+            </header>
+
+            <!-- 3 AI Prediction Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch">
+              <!-- Category Card -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Category</span>
+                  <span class="material-symbols-outlined text-violet text-title-md" aria-hidden="true">category</span>
+                </div>
+                <p id="pred-category" data-design-text-token="title-md" class="font-headline text-title-md text-violet">Authentication &amp; SSO</p>
+                <p id="pred-category-conf" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">96.2% confidence</p>
+              </div>
+
+              <!-- Sentiment Card -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Sentiment</span>
+                  <span class="material-symbols-outlined text-error text-title-md" aria-hidden="true">sentiment_dissatisfied</span>
+                </div>
+                <p id="pred-sentiment" data-design-text-token="title-md" class="font-headline text-title-md text-error">Negative</p>
+                <p id="pred-sentiment-score" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Polarity: -0.84</p>
+              </div>
+
+              <!-- Priority Card -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Suggested Priority</span>
+                  <span class="material-symbols-outlined text-orange text-title-md" aria-hidden="true">bolt</span>
+                </div>
+                <p id="pred-priority" data-design-text-token="title-md" class="font-headline text-title-md text-orange">High (P1)</p>
+                <p id="pred-priority-sla" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">SLA Target: 15m</p>
+              </div>
+            </div>
+
+            <!-- AI Explainability Keywords & Rationale -->
+            <div class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Explainability &amp; Extracted Keywords</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan">Top Feature Weights</span>
+              </div>
+              <div id="explain-bars" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <div class="bg-surface-container-lowest p-gutter-sm rounded border border-outline-variant flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-on-surface">&#34;401 token expired&#34;</span>
+                    <span class="font-mono text-mono-sm text-orange tabular-nums">+0.42</span>
+                  </div>
+                  <div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+                    <div class="h-full bg-orange rounded-full" style="width: 84%;"></div>
+                  </div>
+                </div>
+                <div class="bg-surface-container-lowest p-gutter-sm rounded border border-outline-variant flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-on-surface">&#34;blocking production&#34;</span>
+                    <span class="font-mono text-mono-sm text-violet tabular-nums">+0.31</span>
+                  </div>
+                  <div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+                    <div class="h-full bg-violet rounded-full" style="width: 62%;"></div>
+                  </div>
+                </div>
+                <div class="bg-surface-container-lowest p-gutter-sm rounded border border-outline-variant flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-mono-sm text-on-surface">&#34;enterprise sso&#34;</span>
+                    <span class="font-mono text-mono-sm text-cyan tabular-nums">+0.19</span>
+                  </div>
+                  <div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+                    <div class="h-full bg-cyan rounded-full" style="width: 38%;"></div>
+                  </div>
+                </div>
+              </div>
+              <p id="explain-rationale" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                High-priority escalation triggered by authentication error codes (&#34;401&#34;), multi-user impact (&#34;all EU users&#34;), and production blocker phrasing.
+              </p>
+            </div>
+
+            <!-- Structured JSON Prediction Output -->
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-cyan">Structured JSON Prediction Output</span>
+                <button type="button" onclick="copyJson()" id="copy-json-btn" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-on-surface-variant hover:text-cyan font-mono text-mono-sm transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>
+                  <span>Copy JSON</span>
+                </button>
+              </div>
+              <pre id="json-output" class="font-mono text-mono-sm text-on-surface overflow-x-auto leading-relaxed">{
+  &#34;ticket_id&#34;: &#34;NX-LIVE-9014&#34;,
+  &#34;model&#34;: &#34;nexus-roberta-support-v4.2&#34;,
+  &#34;prediction&#34;: {
+    &#34;category&#34;: &#34;Authentication &amp; SSO&#34;,
+    &#34;category_confidence&#34;: 0.962,
+    &#34;sentiment&#34;: &#34;Negative&#34;,
+    &#34;sentiment_polarity&#34;: -0.84,
+    &#34;priority&#34;: &#34;High&#34;,
+    &#34;sla_minutes&#34;: 15
+  },
+  &#34;nlp_keywords&#34;: [&#34;401&#34;, &#34;token&#34;, &#34;expired&#34;, &#34;enterprise sso&#34;, &#34;blocking production&#34;]
+}</pre>
+            </div>
+          </article>
+        </section>
+
+        <!-- Section 4: Recent Ticket Activity Table -->
+        <section id="support-tickets" aria-label="Recent Ticket Activity" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Recent Ticket Activity</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Live incoming support queue scored and routed by NEXUS NLP</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">All (128)</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm">High Priority (18)</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm">Negative Sentiment (24)</span>
+            </div>
+          </div>
+
+          <div class="w-full overflow-x-auto">
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full bg-surface-container border border-outline-variant rounded-md overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-container-high border-b border-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Ticket ID</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Customer &amp; Subject</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Predicted Category</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Sentiment</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Priority</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Confidence</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase">
+                      <span data-design-text-token="label-sm">Status</span>
+                    </th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm text-on-surface-variant font-label text-label-sm uppercase text-right">
+                      <span data-design-text-token="label-sm">Updated</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-outline-variant">
+                  <tr class="hover:bg-surface-container-high transition-colors duration-state-change ease-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-cyan tabular-nums whitespace-nowrap">
+                      <span data-design-text-token="mono-md">NX-8492</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Enterprise SSO token refresh loop</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Northstar Cloud Corp</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-violet">
+                      <span data-design-text-token="body-sm">Authentication &amp; SSO</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container font-label text-label-sm">Negative</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-orange-container text-on-orange-container font-label text-label-sm">High</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">96.2%</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-cyan-container text-on-cyan-container font-label text-label-sm">Open</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant text-right tabular-nums">4m ago</td>
+                  </tr>
+
+                  <tr class="hover:bg-surface-container-high transition-colors duration-state-change ease-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-cyan tabular-nums whitespace-nowrap">
+                      <span data-design-text-token="mono-md">NX-8491</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Duplicate invoice charge on Pro annual plan</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Helios Logistics Ltd</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-cyan">
+                      <span data-design-text-token="body-sm">Billing &amp; Invoices</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-error-container text-on-error-container font-label text-label-sm">Negative</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-orange-container text-on-orange-container font-label text-label-sm">High</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">94.8%</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-cyan-container text-on-cyan-container font-label text-label-sm">In Progress</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant text-right tabular-nums">11m ago</td>
+                  </tr>
+
+                  <tr class="hover:bg-surface-container-high transition-colors duration-state-change ease-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-cyan tabular-nums whitespace-nowrap">
+                      <span data-design-text-token="mono-md">NX-8490</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Webhook retry exponential backoff configuration</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kestrel Data Systems</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-violet">
+                      <span data-design-text-token="body-sm">Technical API</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest text-on-surface-variant font-label text-label-sm">Neutral</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Medium</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">91.5%</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Resolved</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant text-right tabular-nums">28m ago</td>
+                  </tr>
+
+                  <tr class="hover:bg-surface-container-high transition-colors duration-state-change ease-state-change">
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-md text-cyan tabular-nums whitespace-nowrap">
+                      <span data-design-text-token="mono-md">NX-8489</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">SOC2 Type II compliance report request</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Vanguard FinTech</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-orange">
+                      <span data-design-text-token="body-sm">Account &amp; Security</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Positive</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-surface-container-highest text-on-surface-variant font-label text-label-sm">Low</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface tabular-nums">98.1%</td>
+                    <td class="px-gutter-md py-gutter-sm">
+                      <span data-design-text-token="label-sm" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Resolved</span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-on-surface-variant text-right tabular-nums">42m ago</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const SAMPLES = {
+      sso: {
+        text: "Our enterprise SSO integration has been throwing 401 token expired errors for 45 minutes across all EU users. This is blocking our production launch!",
+        category: "Authentication & SSO",
+        conf: "96.2%",
+        sentiment: "Negative",
+        polarity: -0.84,
+        priority: "High (P1)",
+        sla: "15m",
+        lemmas: ["enterprise", "sso", "401", "token", "expire", "error", "block", "production"],
+        rationale: "High-priority escalation triggered by authentication error codes ('401'), multi-user impact ('all EU users'), and production blocker phrasing."
+      },
+      billing: {
+        text: "We were charged twice on invoice #INV-4920 for our annual Enterprise seat renewal. Please refund the duplicate $4,200 charge immediately.",
+        category: "Billing & Invoices",
+        conf: "97.4%",
+        sentiment: "Negative",
+        polarity: -0.71,
+        priority: "High (P1)",
+        sla: "30m",
+        lemmas: ["charge", "twice", "invoice", "annual", "enterprise", "refund", "duplicate"],
+        rationale: "Billing dispute detected from duplicate charge tokens ('charged twice', 'refund', 'invoice') with high financial urgency."
+      },
+      praise: {
+        text: "The new v2 batch NLP endpoint cut our ticket triage latency in half. Quick question: can we increase our burst quota from 500 to 1,000 req/min?",
+        category: "Technical API",
+        conf: "93.8%",
+        sentiment: "Positive",
+        polarity: 0.78,
+        priority: "Low (P3)",
+        sla: "4h",
+        lemmas: ["v2", "batch", "nlp", "endpoint", "triage", "quota", "request"],
+        rationale: "Positive product feedback paired with a standard API quota expansion inquiry; no service disruption detected."
+      }
+    };
+
+    function loadSample(key) {
+      const s = SAMPLES[key];
+      if (!s) return;
+      document.getElementById('ticket-input').value = s.text;
+      runPrediction(s);
+    }
+
+    function runPrediction(preset) {
+      const raw = document.getElementById('ticket-input').value.trim();
+      const cleaned = raw.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+      const words = cleaned ? cleaned.split(' ') : [];
+      const stopwords = new Set(['our','has','been','for','all','this','is','the','we','were','on','to','from','can','in','and','of','a']);
+      const kept = words.filter(w => !stopwords.has(w));
+
+      document.getElementById('nlp-cleaned').textContent = cleaned || 'empty input';
+      document.getElementById('nlp-tokens-count').textContent = words.length + ' tokens';
+      document.getElementById('nlp-stopwords-count').textContent = (words.length - kept.length) + ' filtered';
+
+      let data = preset;
+      if (!data) {
+        const lower = cleaned;
+        if (lower.includes('invoice') || lower.includes('refund') || lower.includes('charge') || lower.includes('bill')) {
+          data = SAMPLES.billing;
+        } else if (lower.includes('sso') || lower.includes('401') || lower.includes('login') || lower.includes('token')) {
+          data = SAMPLES.sso;
+        } else {
+          data = {
+            category: "Technical API",
+            conf: "91.5%",
+            sentiment: lower.includes('error') || lower.includes('fail') || lower.includes('block') ? "Negative" : "Neutral",
+            polarity: lower.includes('error') || lower.includes('fail') ? -0.62 : 0.14,
+            priority: lower.includes('block') || lower.includes('urgent') ? "High (P1)" : "Medium (P2)",
+            sla: lower.includes('block') || lower.includes('urgent') ? "15m" : "2h",
+            lemmas: kept.slice(0, 8),
+            rationale: "Classified from live tokenized keywords and sentiment polarity scoring."
+          };
+        }
+      }
+
+      document.getElementById('pred-category').textContent = data.category;
+      document.getElementById('pred-category-conf').textContent = data.conf + ' confidence';
+      document.getElementById('pred-sentiment').textContent = data.sentiment;
+      document.getElementById('pred-sentiment-score').textContent = 'Polarity: ' + data.polarity;
+      document.getElementById('pred-priority').textContent = data.priority;
+      document.getElementById('pred-priority-sla').textContent = 'SLA Target: ' + data.sla;
+      document.getElementById('explain-rationale').textContent = data.rationale;
+
+      const lemmaContainer = document.getElementById('nlp-lemmas');
+      lemmaContainer.innerHTML = '';
+      (data.lemmas || kept.slice(0, 8)).forEach((tok, idx) => {
+        const span = document.createElement('span');
+        const palette = idx % 3 === 0 ? 'bg-cyan-container text-on-cyan-container' : (idx % 3 === 1 ? 'bg-violet-container text-on-violet-container' : 'bg-orange-container text-on-orange-container');
+        span.className = 'px-gutter-sm py-gutter-xs rounded-full font-mono text-mono-sm ' + palette;
+        span.textContent = tok;
+        lemmaContainer.appendChild(span);
+      });
+
+      const jsonObj = {
+        ticket_id: "NX-LIVE-9014",
+        model: "nexus-roberta-support-v4.2",
+        prediction: {
+          category: data.category,
+          category_confidence: parseFloat(data.conf) / 100,
+          sentiment: data.sentiment,
+          sentiment_polarity: data.polarity,
+          priority: data.priority.split(' ')[0],
+          sla_target: data.sla
+        },
+        nlp_keywords: data.lemmas || kept.slice(0, 6)
+      };
+      document.getElementById('json-output').textContent = JSON.stringify(jsonObj, null, 2);
+    }
+
+    function copyJson() {
+      const txt = document.getElementById('json-output').textContent;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).catch(() => {});
+      }
+      const btn = document.getElementById('copy-json-btn');
+      btn.querySelector('span:last-child').textContent = 'Copied';
+      setTimeout(() => { btn.querySelector('span:last-child').textContent = 'Copy JSON'; }, 1500);
+    }
+  </script>
+
+
+</body></html>

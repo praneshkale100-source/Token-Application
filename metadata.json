@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — AI Support Intelligence",
+  "description": "Executive Overview & AI Support Intelligence platform for real-time NLP ticket classification, sentiment telemetry, and SLA priority routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

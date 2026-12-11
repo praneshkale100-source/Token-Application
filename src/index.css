@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C3C0FF;
+  --color-on-primary: #1D00A5;
+  --color-primary-container: #4F46E5;
+  --color-on-primary-container: #DAD7FF;
+  --color-secondary: #4CD7F6;
+  --color-on-secondary: #003640;
+  --color-secondary-container: #03B5D3;
+  --color-on-secondary-container: #00424E;
+  --color-tertiary: #D0BCFF;
+  --color-on-tertiary: #3C0091;
+  --color-tertiary-container: #6F3DD9;
+  --color-on-tertiary-container: #E3D5FF;
+  --color-error: #FFB3AD;
+  --color-on-error: #68000A;
+  --color-error-container: #930013;
+  --color-on-error-container: #FFDAD7;
+  --color-background: #0D1322;
+  --color-on-background: #DDE2F8;
+  --color-surface: #0D1322;
+  --color-surface-dim: #0D1322;
+  --color-surface-bright: #33394A;
+  --color-surface-container-lowest: #080E1D;
+  --color-surface-container-low: #151B2B;
+  --color-surface-container: #191F2F;
+  --color-surface-container-high: #242A3A;
+  --color-surface-container-highest: #2F3445;
+  --color-on-surface: #DDE2F8;
+  --color-surface-variant: #464555;
+  --color-on-surface-variant: #C7C4D8;
+  --color-outline: #918FA1;
+  --color-outline-variant: #464555;
+  --color-inverse-surface: #DDE2F8;
+  --color-inverse-on-surface: #2A3040;
+  --color-inverse-primary: #4D44E3;
+  --color-success: #4EDEA3;
+  --color-on-success: #003824;
+  --color-success-container: #005236;
+  --color-on-success-container: #6FFBBE;
+  --color-warning: #FFB95F;
+  --color-on-warning: #472A00;
+  --color-warning-container: #653E00;
+  --color-on-warning-container: #FFDDB8;
+  --color-cyan: #4CD7F6;
+  --color-on-cyan: #003640;
+  --color-cyan-container: #004E5C;
+  --color-on-cyan-container: #ACEDFF;
+  --color-orange: #FFB690;
+  --color-on-orange: #552100;
+  --color-orange-container: #783200;
+  --color-on-orange-container: #FFDBCA;
+  --color-violet: #D0BCFF;
+  --color-on-violet: #3C0091;
+  --color-violet-container: #5516BE;
+  --color-on-violet-container: #E9DDFF;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-label: "Ubuntu", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --text-display-lg: 40px;
+  --text-display-lg--line-height: 48px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-title-sm: 14px;
+  --text-title-sm--line-height: 20px;
+  --text-title-sm--letter-spacing: 0px;
+  --text-title-sm--font-weight: 600;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 400;
+
+  --text-mono-sm: 11px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0.2px;
+  --text-mono-sm--font-weight: 400;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080E1D;
+}
+::-webkit-scrollbar-thumb {
+  background: #2F3445;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #464555;
+}
